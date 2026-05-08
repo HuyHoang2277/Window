@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-glass-bg: var(--glass-widget);
+  --color-glass-panel: var(--glass-panel);
+  --color-glass-widget: var(--glass-widget);
+  --color-glass-border: var(--glass-border);
+  --color-glass-hover: var(--glass-hover);
+  --color-text-main: var(--text-main);
+  --color-text-muted: var(--text-muted);
+}
+
+@layer base {
+
+  :root,
+  .theme-day {
+    --glass-panel: rgba(255, 255, 255, 0);
+    --glass-widget: rgba(255, 255, 255, 0.6);
+    --glass-border: rgba(255, 255, 255, 0.6);
+    --glass-hover: rgba(255, 255, 255, 0.7);
+    --text-main: #1f2937;
+    --text-muted: #4b5563;
+    --solid-bg: #ffffff;
+  }
+
+  .theme-evening {
+    --glass-panel: rgba(0, 0, 0, 0.25);
+    --glass-widget: rgba(0, 0, 0, 0.6);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --glass-hover: rgba(255, 255, 255, 0.3);
+    --text-main: #f9fafb;
+    --text-muted: #d1d5db;
+    --solid-bg: #18181b;
+  }
+
+  .theme-night {
+    --glass-panel: rgba(0, 0, 0, 0.4);
+    --glass-widget: rgba(0, 0, 0, 0.8);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-hover: rgba(255, 255, 255, 0.2);
+    --text-main: #ffffff;
+    --text-muted: #9ca3af;
+    --solid-bg: #0f0f0f;
+  }
+}
